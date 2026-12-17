@@ -20,7 +20,7 @@ struct Transaksi {
     int total;
 };
 
-// BAGIAN STRING Angga & INPUT-OUTPUT
+// BAGIAN ANGGA String & Input-Output
 // Mengubah huruf besar menjadi kecil (tanpa <cctype>)
 string keHurufKecil(string teks) {
     for (size_t i = 0; i < teks.length(); i++) {
@@ -132,7 +132,7 @@ void tampilkanBarang(Barang daftar[], int n) {
     }
 }
 
-// BAGIAN STRING: cari barang, tidak peduli huruf besar/kecil
+// BAGIAN ANGGA: cari barang, tidak peduli huruf besar/kecil
 void menuCariNama(Barang daftar[], int n) {
     string kata;
     cout << "\nMasukkan nama barang: ";
